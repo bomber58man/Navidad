@@ -240,7 +240,7 @@
     return `<article class="game-panel">
       <div class="game-heading"><div><div class="eyebrow">Recuerdo desbloqueado</div><h2>La parada por gasolina</h2><p>La anécdota que todavía me hace reír.</p></div><span class="pill">⛽ ♥</span></div>
       <div class="dialogue-stage">
-        <img class="dialogue-avatar" src="Avatar.png" alt="${line[0] === "Yo" ? "La protagonista responde" : "La protagonista escucha"}" />
+        <img class="dialogue-avatar" src="avatar-elegido.png" alt="${line[0] === "Yo" ? "La protagonista responde" : "La protagonista escucha"}" />
         <div><div class="speech"><div class="speech-speaker">${speaker} ${line[2]}</div><p>${line[1]}</p></div><div class="game-actions">${last ? `<button class="button" data-action="dialogue-next">Completar recuerdo <span>♡</span></button>` : `<button class="button" data-action="dialogue-next">Siguiente <span>→</span></button>`}</div></div>
       </div>
       <div class="game-status">${state.dialogueIndex + 1} / ${gasConversation.length}</div>
@@ -331,7 +331,7 @@
     const worldWidth = 1280;
     const floorY = 273;
     const avatar = new Image();
-    avatar.src = "avatar-elegido.png";
+    avatar.src = "Avatar.png";
     state.platform = {
       active: true, x: 42, y: floorY - 82, vx: 0, vy: 0, width: 53, height: 78,
       grounded: true, hearts: [], collected: 0, camera: 0, lastTime: 0,
