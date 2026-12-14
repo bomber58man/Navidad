@@ -327,6 +327,8 @@
     const canvas = document.querySelector("#platform-canvas");
     if (!canvas) return;
     const ctx = canvas.getContext("2d");
+    ctx.imageSmoothingEnabled = true;
+    ctx.imageSmoothingQuality = "high";
     const finalLevel = state.level === 3;
     const worldWidth = 1280;
     const floorY = 273;
