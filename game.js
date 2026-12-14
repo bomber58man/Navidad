@@ -418,7 +418,21 @@
         const sy = avatar.naturalHeight * .1;
         const sw = avatar.naturalWidth * .6;
         const sh = avatar.naturalHeight * .9;
-        ctx.drawImage(avatar, sx, sy, sw, sh, px - 8, platform.y, platform.width + 17, platform.height);
+        // Mejorar la calidad del escalado
+        ctx.imageSmoothingEnabled = true;
+        ctx.imageSmoothingQuality = "high";
+        
+        // Dibujar el avatar completo, conservando sus proporciones
+        const avatarWidth = 70;
+        const avatarHeight = 95;
+        
+        ctx.drawImage(
+          avatar,
+          px - 20,
+          platform.y - avatarHeight,
+          avatarWidth,
+          avatarHeight
+        );
       }
       else { ctx.fillStyle = "#f4d0bf"; ctx.beginPath(); ctx.arc(px + 26, platform.y + 20, 17, 0, Math.PI * 2); ctx.fill(); ctx.fillStyle = "#191721"; ctx.fillRect(px + 9, platform.y + 5, 34, 11); }
     }
