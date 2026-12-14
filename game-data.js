@@ -11,8 +11,8 @@ window.GAME_DATA = {
     "Busca en un lugar que guarda tus cosas favoritas.",
     "Mira con calma dentro de ese espacio… ya casi llegas."
   ],
-  finalVideo: "media/video-final.mp4",
-  memoryPhoto: "media/recuerdo-especial.jpg",
+  finalVideo: "video-final.mp4",
+  memoryPhoto: "recuerdo-especial.jpg",
   levels: [
     {
       title: "El comienzo",
