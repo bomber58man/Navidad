@@ -335,7 +335,13 @@
     const avatar = new Image();
     avatar.src = "Avatar.png";
     state.platform = {
-      active: true, x: 42, y: floorY - 82, vx: 0, vy: 0, width: 53, height: 78,
+      active: true,
+      x: 42,
+      y: floorY - 105,
+      vx: 0,
+      vy: 0,
+      width: 70,
+      height: 105,
       grounded: true, hearts: [], collected: 0, camera: 0, lastTime: 0,
       obstacles: [{ x: 255, y: floorY - 40, w: 43, h: 40 }, { x: 482, y: floorY - 46, w: 46, h: 46 }, { x: 720, y: floorY - 40, w: 43, h: 40 }, { x: 946, y: floorY - 48, w: 48, h: 48 }],
       platforms: [{ x: 340, y: 221, w: 98, h: 14 }, { x: 575, y: 190, w: 112, h: 14 }, { x: 820, y: 216, w: 106, h: 14 }]
@@ -418,19 +424,16 @@
         const sy = avatar.naturalHeight * .1;
         const sw = avatar.naturalWidth * .6;
         const sh = avatar.naturalHeight * .9;
-       // Calidad de imagen
+       // Dibujar avatar apoyado directamente sobre su hitbox
       ctx.imageSmoothingEnabled = true;
       ctx.imageSmoothingQuality = "high";
       
-      // Dimensiones del avatar
       const avatarWidth = 70;
       const avatarHeight = 105;
       
-      // Centrar el personaje y apoyar sus pies en el suelo
-      const avatarX = px + (platform.width - avatarWidth) / 2;
-      const avatarY = platform.y + platform.height - avatarHeight;
+      const avatarX = px;
+      const avatarY = platform.y;
       
-      // Dibujar imagen completa
       ctx.drawImage(
         avatar,
         avatarX,
